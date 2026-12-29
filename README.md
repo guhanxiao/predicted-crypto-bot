@@ -1,5 +1,9 @@
 # predicted-crypto-bot
 
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/guhanxiao/predicted-crypto-bot/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/guhanxiao/predicted-crypto-bot/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+
 Momentum paper-trading bot for predicted.gg crypto markets (make.fun
 predicted-crypto-week-02). Five perpetuals (BTC/ETH/SOL/XRP/DOGE),
 24h momentum signal with a 1.1% entry threshold and strength-weighted
